@@ -26,6 +26,7 @@
 - [Mai1333] (https://github.com/Mai1333)ributors
 - [Krishan Kumar Singh](https://github.com/Krishan131)
 - [Ashwin Kapile](https://github.com/Ashking07)
+- [Pragati Inani](https://github.com/notp04)
 - [Paola Juarez](https://github.com/pjuarezm-dev)
 - [Nowshin Arony](https://github.com/nowshinarony)
 - [Aashka Rawal] (https://github.com/aashka-05)
